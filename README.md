@@ -14,4 +14,4 @@ The wallpapers in these folders were copied from other collections. Thanks to th
 | [`D3Ext-aesthetic-wallpapers`](D3Ext-aesthetic-wallpapers) | [D3Ext/aesthetic-wallpapers](https://github.com/D3Ext/aesthetic-wallpapers) | 358 | [MIT](https://github.com/D3Ext/aesthetic-wallpapers/blob/HEAD/LICENSE), Copyright (c) 2025 D3Ext |
 | [`rose-pine-wallpapers`](rose-pine-wallpapers) | [rose-pine/wallpapers](https://github.com/rose-pine/wallpapers) | 93 | [CC0 1.0](https://github.com/rose-pine/wallpapers/blob/HEAD/LICENSE) |
 
-Rights to individual images remain with their original creators, and a collection's licence may not cover every image in it. If you made one of these images and want it credited or removed, please open an issue.
+Rights to individual images remain with their original creators, and a collection's licence may not cover every image in it. If you made one of these images and want it credited or removed, please open a pull request.
